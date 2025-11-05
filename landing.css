@@ -53,3 +53,41 @@ a {
 .list-items a {
   padding: 10px;
 }
+.header-body {
+  display: flex;
+  background-color: #1f2937;
+}
+
+.right-header {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.left-header {
+  flex: 1;
+  color: white;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding-left: 60px;
+}
+
+.hero-text {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+.subhero-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+#button {
+  padding: 8px;
+  border-radius: 10px;
+  background-color: blueviolet;
+  color: white;
+  font-family: sans-serif;
+  width: max-content;
+}
