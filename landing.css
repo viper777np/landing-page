@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 .layout_layout {
   margin: 0 50px;
 }
@@ -131,4 +132,38 @@ blockquote {
   display: block;
   width: max-content;
   float: right;
+}
+
+.subscribe {
+  background-color: #3882f6;
+  display: flex;
+  margin: 50px 200px;
+  padding: 50px 100px;
+  border-radius: 10px;
+}
+.subscribe > div {
+  flex: 1;
+}
+.button {
+  display: flex;
+  justify-content: flex-end;
+}
+.button button {
+  background-color: #3882f6;
+  border: 2px solid white;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+}
+
+.text .main-text {
+  font-size: 25px;
+  color: white;
+  font-family: sans-serif;
+  font-weight: 300;
+}
+.text .submain-text {
+  color: white;
+  font-size: 15px;
+  font-family: sans-serif;
 }
