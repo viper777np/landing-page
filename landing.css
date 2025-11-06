@@ -167,3 +167,11 @@ blockquote {
   font-size: 15px;
   font-family: sans-serif;
 }
+
+footer {
+  background-color: #1f2937;
+  color: white;
+  padding: 30px 500px;
+  text-align: center;
+  font-size: 18px;
+}
