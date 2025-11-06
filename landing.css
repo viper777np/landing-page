@@ -91,3 +91,25 @@ a {
   font-family: sans-serif;
   width: max-content;
 }
+.topic-heading {
+  font-size: 38px;
+  font-weight: 900;
+  color: #1f2937;
+  margin: 30px auto;
+  width: max-content;
+}
+
+.memory-container {
+  display: flex;
+  justify-content: center;
+}
+.moment {
+  flex: 1;
+}
+.moment img {
+  border: 15px solid #3882f6;
+  border-radius: 10px;
+}
+.moment p {
+  width: 250px;
+}
