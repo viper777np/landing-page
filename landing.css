@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 .layout_layout {
-  margin: 0 30px;
+  margin: 0 50px;
 }
 
 .primary-header {
@@ -112,4 +112,23 @@ a {
 }
 .moment p {
   width: 250px;
+}
+
+.quote {
+  background-color: #e5e7eb;
+  margin-top: 100px;
+}
+
+blockquote {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  padding: 100px 200px;
+}
+
+.quote cite {
+  margin-top: 30px;
+  display: block;
+  width: max-content;
+  float: right;
 }
